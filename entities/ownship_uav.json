@@ -1,0 +1,31 @@
+{
+  "entityId": "polybolos-barksdale-ownship-001",
+  "description": "Demo friendly UAV near Barksdale (synthetic)",
+  "isLive": true,
+  "createdTime": "2026-07-26T00:00:00Z",
+  "expiryTime": "2099-01-01T00:00:00Z",
+  "aliases": { "name": "OWN-UAV-1" },
+  "milView": {
+    "disposition": "DISPOSITION_FRIENDLY",
+    "environment": "ENVIRONMENT_AIR"
+  },
+  "location": {
+    "position": {
+      "latitudeDegrees": 32.5010,
+      "longitudeDegrees": -93.6500,
+      "altitudeHaeMeters": 180.0
+    }
+  },
+  "ontology": {
+    "template": "TEMPLATE_TRACK",
+    "platformType": "UAV"
+  },
+  "provenance": {
+    "dataType": "scenario",
+    "integrationName": "polybolos-lattice-barksdale-scenario",
+    "sourceUpdateTime": "2026-07-26T00:00:00Z"
+  },
+  "dataClassification": {
+    "default": { "level": "CLASSIFICATION_LEVELS_UNCLASSIFIED" }
+  }
+}

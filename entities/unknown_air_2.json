@@ -1,0 +1,31 @@
+{
+  "entityId": "polybolos-barksdale-unknown-002",
+  "description": "Demo unknown air track NE of Barksdale (synthetic)",
+  "isLive": true,
+  "createdTime": "2026-07-26T00:00:00Z",
+  "expiryTime": "2099-01-01T00:00:00Z",
+  "aliases": { "name": "UNK-AIR-2" },
+  "milView": {
+    "disposition": "DISPOSITION_UNKNOWN",
+    "environment": "ENVIRONMENT_AIR"
+  },
+  "location": {
+    "position": {
+      "latitudeDegrees": 32.5450,
+      "longitudeDegrees": -93.5800,
+      "altitudeHaeMeters": 3800.0
+    }
+  },
+  "ontology": {
+    "template": "TEMPLATE_TRACK",
+    "platformType": "UNKNOWN AIR VEHICLE"
+  },
+  "provenance": {
+    "dataType": "scenario",
+    "integrationName": "polybolos-lattice-barksdale-scenario",
+    "sourceUpdateTime": "2026-07-26T00:00:00Z"
+  },
+  "dataClassification": {
+    "default": { "level": "CLASSIFICATION_LEVELS_UNCLASSIFIED" }
+  }
+}

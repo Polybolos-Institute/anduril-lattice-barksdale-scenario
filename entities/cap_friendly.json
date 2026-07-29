@@ -1,0 +1,31 @@
+{
+  "entityId": "polybolos-barksdale-cap-001",
+  "description": "Demo friendly CAP near Barksdale (synthetic)",
+  "isLive": true,
+  "createdTime": "2026-07-26T00:00:00Z",
+  "expiryTime": "2099-01-01T00:00:00Z",
+  "aliases": { "name": "CAP-NORTH" },
+  "milView": {
+    "disposition": "DISPOSITION_FRIENDLY",
+    "environment": "ENVIRONMENT_AIR"
+  },
+  "location": {
+    "position": {
+      "latitudeDegrees": 32.5210,
+      "longitudeDegrees": -93.6626,
+      "altitudeHaeMeters": 3500.0
+    }
+  },
+  "ontology": {
+    "template": "TEMPLATE_TRACK",
+    "platformType": "FIXED WING"
+  },
+  "provenance": {
+    "dataType": "scenario",
+    "integrationName": "polybolos-lattice-barksdale-scenario",
+    "sourceUpdateTime": "2026-07-26T00:00:00Z"
+  },
+  "dataClassification": {
+    "default": { "level": "CLASSIFICATION_LEVELS_UNCLASSIFIED" }
+  }
+}
